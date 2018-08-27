@@ -49,9 +49,17 @@ Datatypes
       "Bob"
       "Charlie"
     var myObject =
-      :name = "John Donut"
+      :name = "Batman"
       :age = 47
     var myBinary = binary
+
+Property access
+---------------
+    ~ Properties and indexes of objects and arrays can be accessed with a number or name preceded by `:`
+    myObject:name == "Batman"
+    myArray:2 == "Charlie"
+    ~ or you can use and expression enclosed in `[]`
+    myArray[2-1] == "Bob"
 
 Flow control
 ------------
