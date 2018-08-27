@@ -65,13 +65,32 @@ Flow control
     var i = 100
     while i > 0
       print "I will not text in class."
+      i -= 1
 
 Functions calls
 ---------------
     ~ Functions are called quite simply by their name, followed by its parameters, separated by space.
     ~ In these examples `array_push` and `array_pop` are functions, `inbox` and `outbox` are arrays.
     array_push outbox array_pop inbox
+
     ~ Sometimes it might be clearer with parenthesis for each parameter.
-    ~ The above and below calls are equivalent.
+    ~ This call is equivalent to the above.
     array_push (outbox) (array_pop (inbox))
 
+Operators
+---------
+    ("42" != 42) == true ~ strict comparison of both datatype and value
+    3 >= 2 ~ compare values: <, >, <=, >=
+    73 + 62 * 49 == 3111 ~ not 6615 as multiplication precedes addition. (Order of operations)
+    15 % 8 == 7 ~ modulus
+    true && true ~ logical AND
+    false || true ~ logical OR
+    number += 3 ~ add and assign. Also: -=, *=, /= and %=
+
+Includes
+--------
+    ~ Functions and globals from other source files can be included.
+    include "./library.poem" lib\
+    ~ `lib\` is a prefix for all functions and globals in the included file.
+    ~ All functions calls starting with the prefix refer to the included file.
+    lib\say_hello "World"
