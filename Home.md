@@ -1,5 +1,5 @@
-Welcome to the poetry wiki!
-===========================
+Poetry syntax
+=============
 
 Comments
 --------
