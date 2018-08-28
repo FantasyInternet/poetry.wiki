@@ -1,6 +1,3 @@
-Poetry syntax
-=============
-
 Comments
 --------
     ~ Line comments start with a tilde
