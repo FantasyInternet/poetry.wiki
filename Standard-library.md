@@ -1,42 +1,42 @@
 General value functions
 -----------------------
-    address_of <value>
-    size_of <value>
-    datatype_of <value>
+    address_of <value>  ~ address in linear memory
+    size_of <value>     ~ the byte length of the value
+    datatype_of <value> ~ datatype id: 0=null, 1=boolean, 2=number, 3=string, 4=array, 5=object, 6=binary
 
 Binary functions
 ----------------
-    binary_slice <binary> <start> <length>
-    binary_search <binary> <subbin> <start>
-    binary_read <binary> <pos>
-    binary_write <binary> <pos> <data>
+    binary_slice <binary> <start> <length>  ~ part of the binary as new binary
+    binary_search <binary> <subbin> <start> ~ position of <subbin> or null, if not found
+    binary_read <binary> <pos>              ~ byte value [0-255]
+    binary_write <binary> <pos> <data>      ~ write numeric or (binary) strings to position; returns null
 
 String functions
 ----------------
-    string_length <string>
+    string_length <string>                  ~ length in characters
     string_slice <string> <start> <length>
     string_search <string> <substr> <start>
-    string_lower <string>
-    string_upper <string>
+    string_lower <string>                   ~ convert to lower case and return new string
+    string_upper <string>                   ~ convert to upper case and return new string
 
 Array functions
 ---------------
-    array_length <array>
-    array_insert <array> <index> <value>
-    array_remove <array> <index>
-    array_push <array> <value>
-    array_pop <array>
-    array_unshift <array> <value>
-    array_shift <array>
+    array_length <array>                 ~ number of elements in array
+    array_insert <array> <index> <value> ~ insert value into array; returns inserted value
+    array_remove <array> <index>         ~ remove value from array; returns removed value
+    array_push <array> <value>           ~ add value to end of array; returns inserted value
+    array_pop <array>                    ~ remove value from end of array; returns removed value
+    array_unshift <array> <value>        ~ add value to beginning of array; returns inserted value
+    array_shift <array>                  ~ remove value from beginning of array; returns removed value
     array_search <array> <value> <start>
     array_slice <array> <start> <length>
     array_splice <array> <start> <delete> <replace>
-    array_sort <array>
+    array_sort <array>                   ~ returns new sorted array
 
 Object functions
 ----------------
-    object_keys <object>
-    object_values <object>
+    object_keys <object>   ~ array of object properties
+    object_values <object> ~ array of object values
 
 Math functions
 --------------
