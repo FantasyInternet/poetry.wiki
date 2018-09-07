@@ -71,6 +71,9 @@ Flow control
     while i > 0
       print "I will not text in class."
       i -= 1
+    
+    for friend in friends
+      print "Hello "+friend+"!"
 
 Functions calls
 ---------------
@@ -91,6 +94,7 @@ Operators
     true && true ~ logical AND
     false || true ~ logical OR
     number += 3 ~ add and assign. Also: -=, *=, /= and %=
+    number++ ~ increment by 1
 
 Includes
 --------
