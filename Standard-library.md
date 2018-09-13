@@ -6,6 +6,7 @@ General value functions
 
 Binary functions
 ----------------
+    binary_string <length>                  ~ create new binary with given byte length
     binary_slice <binary> <start> <length>  ~ part of the binary as new binary
     binary_search <binary> <subbin> <start> ~ position of <subbin> or null, if not found
     binary_read <binary> <pos>              ~ byte value [0-255]
