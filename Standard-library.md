@@ -33,6 +33,7 @@ Array functions
     array_slice <array> <start> <length>
     array_splice <array> <start> <delete> <replace>
     array_sort <array>                   ~ returns new sorted array
+    range <start> <end> <step>           ~ generate array with numbers from <start> up to (but not including) <end>
 
 Object functions
 ----------------
