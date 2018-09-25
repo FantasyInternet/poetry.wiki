@@ -1,9 +1,9 @@
 Comments
 --------
     ~ Line comments start with a tilde
-    ~`
-      You can make block comments with back ticks
-    `
+    ` You can make block comments
+      with back ticks `
+    
 
 Imports
 -------
