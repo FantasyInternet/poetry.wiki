@@ -19,6 +19,8 @@ String functions
     string_search <string> <substr> <start>
     string_lower <string>                   ~ convert to lower case and return new string
     string_upper <string>                   ~ convert to upper case and return new string
+    char <code_point>                       ~ create character from unicode code point
+    char_code <string> [<pos>]              ~ get unicode code point from character
 
 Array functions
 ---------------
