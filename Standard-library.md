@@ -19,6 +19,7 @@ String functions
     string_search <string> <substr> <start>
     string_lower <string>                   ~ convert to lower case and return new string
     string_upper <string>                   ~ convert to upper case and return new string
+    string_split <string> <seperator>       ~ split string into an array of substrings
     char <code_point>                       ~ create character from unicode code point
     char_code <string> [<pos>]              ~ get unicode code point from character
 
@@ -35,6 +36,7 @@ Array functions
     array_slice <array> <start> <length>
     array_splice <array> <start> <delete> <replace>
     array_sort <array>                   ~ returns new sorted array
+    array_join <array> <glue>            ~ concatenate all values into one big string
     range <start> <end> <step>           ~ generate array with numbers from <start> up to (but not including) <end>
 
 Object functions
