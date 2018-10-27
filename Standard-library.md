@@ -44,6 +44,11 @@ Object functions
     object_keys <object>   ~ array of object properties
     object_values <object> ~ array of object values
 
+JSON
+----
+    json_encode <value>
+    json_decode <json_string>
+
 Math functions
 --------------
     abs <number>
