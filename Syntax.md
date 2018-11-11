@@ -94,7 +94,7 @@ Operators
     true && true ~ logical AND
     false || true ~ logical OR
     number += 3 ~ add and assign. Also: -=, *=, /= and %=
-    number++ ~ increment by 1 (Beware that `++` and `--` operates in-place. Any var referencing the same number will be affected)
+    number++ ~ increment by 1 (Beware that `++` and `--` operates in-place. Any var referencing the same number might be affected)
 
 Includes
 --------
